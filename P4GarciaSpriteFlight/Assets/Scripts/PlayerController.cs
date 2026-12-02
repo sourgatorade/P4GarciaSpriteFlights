@@ -52,7 +52,7 @@ public class NewMonoBehaviourScript : MonoBehaviour
     {
         Destroy(gameObject);
         Instantiate(explosionEffect, transform.position, transform.rotation);
-        restartButton.style.display = DisplayStyle.Flex;
+        restartButton.style.display = DisplayStyle.Flex;       
     }
 
     void ReloadScene()
